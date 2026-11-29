@@ -1,15 +1,15 @@
-# ZeTheta Data Analyst - Repository
-### Advanced Financial Analytics, Risk Assessment & AI Agent Solutions
+# ZeTheta Data Analyst - Master Repository
+### Advanced Financial Engineering, Fixed Income Risk Analytics & AI Agent Solutions
 
 [![License](https://img.shields.io/badge/License-ZeTheta--Proprietary-blue.svg)](LICENSE)
 [![Candidate](https://img.shields.io/badge/Candidate-Anant-gold.svg)]()
-[![Modules](https://img.shields.io/badge/Completed-Project%201A-brightgreen.svg)]()
+[![Modules Completed](https://img.shields.io/badge/Completed-Project%201A%20%26%201B-brightgreen.svg)]()
 [![Status](https://img.shields.io/badge/Submission-Ready-success.svg)]()
 
 ---
 
 ## 📌 Repository Overview
-This repository contains the end-to-end coursework, models, reports, presentations, and technical code developed by **Anant** for the **ZeTheta Data Analyst Program administered by ZeTheta Algorithms Private Limited**.
+This repository contains the comprehensive coursework, mathematical models, production-grade reports, Power BI data models, Excel validation workbooks, executive presentation decks, and Python/R codebases developed by **Anant** for the **ZeTheta Data Analyst Program administered by ZeTheta Algorithms Private Limited**.
 
 ---
 
@@ -19,62 +19,69 @@ This repository contains the end-to-end coursework, models, reports, presentatio
 ZeTheta-Data-Analyst/
 │
 ├── Project 1/
-│   ├── README.md
+│   ├── README.md                                  # Overview of all Project 1 modules
 │   │
-│   ├── Project 1A/                                # Data Analyst Securitisation AI Agent
-│   │   ├── README.md                              # Comprehensive Module 1A Documentation
+│   ├── Project 1A/                                # Data Analyst Securitisation AI Agent (483553A)
 │   │   ├── 483553A_Anant_MainReport.pdf           # 42-Page Master Technical Report (35% Weight)
-│   │   ├── 483553A_Anant_PowerBI_Model.pbix       # Power BI Model with Star Schema & 88 DAX Measures (25%)
-│   │   ├── 483553A_Anant_PowerBI_Model.pbit       # Power BI Template Companion
-│   │   ├── 483553A_Anant_Excel_Workbooks.xlsx     # Master 9-Tab Excel Validation Model (15%)
-│   │   ├── 483553A_Anant_FinalPresentation.pptx   # 10-Slide Executive Presentation Deck (15%)
-│   │   ├── 483553A_Anant_FinalPresentation.pdf    # PDF Slide Deck
-│   │   │
-│   │   ├── auto_loan_securitisation_data.csv      # 500-Loan Raw Collateral Tape (58 Fields)
-│   │   ├── dpd_snapshot_history.csv               # 6,000 Longitudinal Monthly Snapshot Records
-│   │   ├── dynamic_loss_monthly.csv               # 12-Month Performance Series (CPR, CDR, Spread)
-│   │   ├── static_pool_vintage_data.csv           # 15 Quarterly Origination Cohorts (MOB 1-36)
-│   │   ├── 483553A_Data_Analyst_Securitisation.pdf# Project Specification Guide
-│   │   │
-│   │   ├── src/                                   # Model & Report Generation Pipeline
-│   │   │   ├── build_excel_workbook.py            # Generates Master Excel Validation Workbook
-│   │   │   ├── build_pbix.py                      # Generates Star Schema Power BI Model Package
-│   │   │   ├── build_pdf_report.py                # Compiles 42-Page Master Report
-│   │   │   └── build_presentation.py              # Generates Executive Presentation
-│   │   │
-│   │   └── tests/                                 # Unit Test Suite
-│   │       └── test_securitisation_model.py       # 9/9 Automated Tests (100% Pass Rate)
+│   │   ├── 483553A_Anant_PowerBI_Model.pbix       # Power BI Star Schema Model (88 DAX Measures)
+│   │   ├── 483553A_Anant_PowerBI_Model.pbit       # Power BI Report Template
+│   │   ├── 483553A_Anant_Excel_Workbooks.xlsx     # Master 9-Tab Excel Validation Model
+│   │   ├── 483553A_Anant_FinalPresentation.pptx   # 10-Slide Executive Presentation Deck
+│   │   ├── 483553A_Anant_FinalPresentation.pdf    # Companion Presentation PDF
+│   │   ├── 483553A_Anant_Project1A_Feedback.pdf   # Candidate Reflection & 2-Min Video Script
+│   │   ├── auto_loan_securitisation_data.csv      # Raw Collateral Tape (500 Loans, 58 Columns)
+│   │   ├── dpd_snapshot_history.csv               # 6,000 Monthly Performance Snapshots
+│   │   ├── dynamic_loss_monthly.csv               # 12-Month Performance Curves (CPR, CDR)
+│   │   ├── static_pool_vintage_data.csv           # 15 Quarterly Origination Vintages
+│   │   ├── src/                                   # Python pipeline & report generators
+│   │   └── tests/                                 # 9 Automated validation unit tests (9/9 pass)
 │   │
-│   ├── Project 1B/                                # Convexity Sensitivity AI Agent (Upcoming)
-│   ├── Project 1C/                                # Forex Trading Signal (Upcoming)
-│   └── Project 1D/                                # Commodity Price Forecasting Agent (Upcoming)
+│   └── Project 1B/                                # Convexity Sensitivity AI Agent (483553B)
+│       ├── 483553B_Anant_MainReport.pdf           # 68-Page Master Technical Publication
+│       ├── 483553B_Anant_PowerBI_Model.pbix       # Power BI Star Schema Model (42 DAX Measures)
+│       ├── 483553B_Anant_PowerBI_Model.pbit       # Power BI Report Template
+│       ├── 483553B_Anant_Excel_Workbooks.xlsx     # 7-Tab Validation Workbook + 42 DAX Dictionary
+│       ├── 483553B_Anant_FinalPresentation.pptx   # 10-Slide Executive Presentation Deck
+│       ├── 483553B_Anant_FinalPresentation.pdf    # Companion Presentation PDF
+│       ├── 483553B_Anant_Project1B_Feedback.pdf   # Candidate Reflection & 2-Min Video Script
+│       ├── bond_portfolio_data.csv                # 300 Institutional Bonds Dataset (44 Columns)
+│       ├── monte_carlo_scenarios.csv              # 1,000 Multi-Factor Monte Carlo Scenarios
+│       ├── yield_curve_history.csv                # 264 Historical Yield Curve Observations
+│       ├── src/                                   # Modular Python & R analytical pipeline
+│       │   ├── bond_pricing.py                    # Dirty/Clean price, YTM Newton-Raphson, Duration
+│       │   ├── portfolio_analytics.py             # Portfolio DV01 & Key Rate Duration Engine
+│       │   ├── yield_curve.py                     # Nelson-Siegel & Svensson curve calibration
+│       │   ├── monte_carlo.py                     # 3-Factor Cholesky Monte Carlo simulation engine
+│       │   ├── var_backtest.py                    # Kupiec POF likelihood ratio regulatory test
+│       │   ├── ml_models.py                       # OLS, Random Forest, XGBoost & MLP Regressors
+│       │   ├── shap_explainability.py             # SHAP game-theoretic factor attributions
+│       │   ├── duration_convexity_analysis.R      # R sensitivity curves and ggplot2 charts
+│       │   └── sensitivity_visualization.R        # R distribution density scripts
+│       └── tests/                                 # 7 Automated validation unit tests (7/7 pass)
 │
-├── .gitignore
-├── LICENSE
-└── README.md
+└── README.md                                      # Root repository documentation
 ```
 
 ---
 
-## 🚀 Module Highlights: Project 1A (Securitisation AI Agent)
-* **Asset Class:** Indian Retail Auto Loan Asset-Backed Securitisation (ABS).
-* **Pool Balances:** Original INR 546.07M | Current INR 317.79M (**Pool Factor: 0.5819**).
-* **Key Yield Metrics:** WAC: 10.95% p.a. | WAM: 45.14 Months | WALA: 16.76 Months (RBI MHP Compliant).
-* **Credit Enhancements:** Senior Class A Cushion: **22.28%** (CRISIL / S&P AAA(sf) Rating Maintained).
-* **IFRS 9 ECL Model:** Total provision of **INR 11.66M** (3.67% portfolio coverage) cross-validated with **0.00 variance** against Excel.
-* **Cash Flow Waterfall:** Top-down sequential distribution with automated cash traps diverting excess spread upon Mezzanine OC trigger breach.
-* **DAX Measure Library:** **88 production-grade measures** across 9 categories executing in under 100ms in DAX Studio.
-* **Securitisation Risk Arena:** Comprehensive browser-based gamified simulation concept featuring Campaign Mode (8 levels), Assessment Mode, and Crisis Arena backed by a 5-year B2B/B2C SaaS commercial model.
+## 📊 Summary of Completed Modules
+
+| Module | Project Code | Topic / Asset Class | Key Deliverables | Verification Status |
+| :--- | :--- | :--- | :--- | :--- |
+| **Project 1A** | `483553A` | Auto Loan Securitisation ABS, IFRS 9 ECL, Waterfall & Risk Arena | 42-page PDF, .pbix, .xlsx, .pptx, Feedback PDF | **100% Passed (9/9 Tests)** |
+| **Project 1B** | `483553B` | Convexity Sensitivity AI Agent, Nelson-Siegel, Monte Carlo VaR, XGBoost | 68-page PDF, .pbix, .xlsx, .pptx, Feedback PDF | **100% Passed (7/7 Tests)** |
 
 ---
 
-## 🧪 Automated Testing
-Run the automated test suite from the repository root:
-```bash
-python -m unittest discover -s "Project 1/Project 1A/tests" -v
+## 🚀 Execution & Verification Instructions
+All analytical models and unit test suites can be validated via pytest:
+```powershell
+# Run Project 1A Tests (9 tests)
+pytest "Project 1/Project 1A/tests/test_securitisation_model.py" -v
+
+# Run Project 1B Tests (7 tests)
+pytest "Project 1/Project 1B/tests/test_bond_analytics.py" -v
 ```
 
 ---
-
-## 🔒 Ownership & Copyright
-Copyright (c) 2026 ZeTheta Algorithms Private Limited. All intellectual property arising from this work is reserved under confidential assessment terms.
+*Developed by Anant for ZeTheta Algorithms Private Limited. All rights reserved.*
